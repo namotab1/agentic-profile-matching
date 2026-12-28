@@ -18,34 +18,17 @@ write interview questions for C049, save, done.
 ## State machine
 
 ```mermaid
----
-config:
-  flowchart:
-    curve: linear
----
-graph TD;
-	__start__([<p>__start__</p>]):::first
-	parse_jd(parse_jd)
-	extract_requirements(extract_requirements)
-	search_resumes(search_resumes)
-	rank_candidates(rank_candidates)
-	generate_report(generate_report)
-	human_feedback(human_feedback)
-	act(act)
-	__end__([<p>__end__</p>]):::last
-	__start__ --> parse_jd;
-	act --> human_feedback;
-	extract_requirements --> search_resumes;
-	generate_report --> human_feedback;
-	human_feedback -.-> __end__;
-	human_feedback -.-> act;
-	human_feedback -.-> search_resumes;
-	parse_jd --> extract_requirements;
-	rank_candidates --> generate_report;
-	search_resumes --> rank_candidates;
-	classDef default fill:#f2f0ff,line-height:1.2
-	classDef first fill-opacity:0
-	classDef last fill:#bfb6fc
+graph TD
+    START([START]) --> parse_jd
+    parse_jd --> extract_requirements
+    extract_requirements --> search_resumes
+    search_resumes --> rank_candidates
+    rank_candidates --> generate_report
+    generate_report --> human_feedback
+    human_feedback -->|question or action| act
+    act --> human_feedback
+    human_feedback -->|requirements changed| search_resumes
+    human_feedback -->|done| FINISH([END])
 ```
 
 `human_feedback` pauses the graph with `interrupt()`. `act` answers and returns to it; a refinement
