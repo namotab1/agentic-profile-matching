@@ -1,0 +1,11 @@
+Name: David Shah
+Title: Data Engineer
+Years of experience: 5
+Skills: Airflow, Spark, PostgreSQL
+
+Summary
+Data Engineer who has shipped projects using Airflow and Spark.
+
+Projects
+- Led a migration using Airflow and Spark, with no downtime.
+- Built a customer dashboard using PostgreSQL, reducing load time by 35%.

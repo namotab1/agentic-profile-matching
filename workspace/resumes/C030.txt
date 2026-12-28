@@ -1,0 +1,11 @@
+Name: Aarav Rao
+Title: Full Stack Developer
+Years of experience: 7
+Skills: Docker, MongoDB, Node.js, JavaScript
+
+Summary
+Full Stack Developer who has shipped projects using Docker and MongoDB.
+
+Projects
+- Led a migration using Docker and MongoDB, used by 40 support staff.
+- Built a customer dashboard using Node.js and JavaScript, serving 10,000 monthly users.

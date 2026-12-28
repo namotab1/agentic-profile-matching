@@ -1,0 +1,12 @@
+Name: David Mehta
+Title: Full Stack Developer
+Years of experience: 2
+Skills: React, JavaScript, Python, AWS, MongoDB
+
+Summary
+Full Stack Developer who has shipped projects using React and JavaScript.
+
+Projects
+- Automated the release process using React and JavaScript, saving the team 5 hours a week.
+- Automated the release process using Python and AWS, with tests added to CI.
+- Led a migration using MongoDB, saving the team 5 hours a week.

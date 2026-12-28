@@ -1,0 +1,11 @@
+Name: David Rao
+Title: Backend Developer
+Years of experience: 9
+Skills: PostgreSQL, FastAPI, Docker
+
+Summary
+Backend Developer who has shipped projects using PostgreSQL and FastAPI.
+
+Projects
+- Fixed recurring production bugs using PostgreSQL and FastAPI, serving 10,000 monthly users.
+- Fixed recurring production bugs using Docker, used by 40 support staff.

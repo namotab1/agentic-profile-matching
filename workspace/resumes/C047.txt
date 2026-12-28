@@ -1,0 +1,11 @@
+Name: Rahul Mehta
+Title: Full Stack Developer
+Years of experience: 3
+Skills: MongoDB, Python, JavaScript
+
+Summary
+Full Stack Developer who has shipped projects using MongoDB and Python.
+
+Projects
+- Cut page or api response time using MongoDB and Python, reducing load time by 35%.
+- Built a customer dashboard using JavaScript, used by 40 support staff.

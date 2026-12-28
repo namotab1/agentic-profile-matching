@@ -1,0 +1,11 @@
+Name: Rahul Lee
+Title: Frontend Developer
+Years of experience: 8
+Skills: Next.js, JavaScript, Docker
+
+Summary
+Frontend Developer who has shipped projects using Next.js and JavaScript.
+
+Projects
+- Automated the release process using Next.js and JavaScript, used by 40 support staff.
+- Built an internal admin tool using Docker, reducing load time by 35%.

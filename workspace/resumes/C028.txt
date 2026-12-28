@@ -1,0 +1,11 @@
+Name: Aarav Das
+Title: Frontend Developer
+Years of experience: 6
+Skills: JavaScript, CSS, React, Docker
+
+Summary
+Frontend Developer who has shipped projects using JavaScript and CSS.
+
+Projects
+- Built a customer dashboard using JavaScript and CSS, saving the team 5 hours a week.
+- Cut page or api response time using React and Docker, saving the team 5 hours a week.

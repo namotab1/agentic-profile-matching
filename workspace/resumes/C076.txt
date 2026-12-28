@@ -1,0 +1,12 @@
+Name: Sara Brown
+Title: Data Engineer
+Years of experience: 7
+Skills: Python, SQL, Spark, Kafka, Airflow
+
+Summary
+Data Engineer who has shipped projects using Python and SQL.
+
+Projects
+- Built a customer dashboard using Python and SQL, with no downtime.
+- Cut page or api response time using Spark and Kafka, with tests added to CI.
+- Fixed recurring production bugs using Airflow, saving the team 5 hours a week.

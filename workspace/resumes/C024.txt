@@ -1,0 +1,11 @@
+Name: Aarav Iyer
+Title: Frontend Developer
+Years of experience: 2
+Skills: JavaScript, Next.js, Docker
+
+Summary
+Frontend Developer who has shipped projects using JavaScript and Next.js.
+
+Projects
+- Automated the release process using JavaScript and Next.js, serving 10,000 monthly users.
+- Automated the release process using Docker, reducing load time by 35%.

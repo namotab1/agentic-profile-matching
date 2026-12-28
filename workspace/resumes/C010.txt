@@ -1,0 +1,11 @@
+Name: John Rao
+Title: Full Stack Developer
+Years of experience: 2
+Skills: TypeScript, MongoDB, Python, AWS
+
+Summary
+Full Stack Developer who has shipped projects using TypeScript and MongoDB.
+
+Projects
+- Led a migration using TypeScript and MongoDB, reducing load time by 35%.
+- Cut page or api response time using Python and AWS, with no downtime.

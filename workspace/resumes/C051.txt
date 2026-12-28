@@ -1,0 +1,12 @@
+Name: Neha Shah
+Title: Data Engineer
+Years of experience: 4
+Skills: Spark, SQL, PostgreSQL, Airflow, Kafka, Python
+
+Summary
+Data Engineer who has shipped projects using Spark and SQL.
+
+Projects
+- Automated the release process using Spark and SQL, used by 40 support staff.
+- Fixed recurring production bugs using PostgreSQL and Airflow, with tests added to CI.
+- Cut page or api response time using Kafka and Python, with tests added to CI.

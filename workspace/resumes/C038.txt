@@ -1,0 +1,11 @@
+Name: Priya Das
+Title: Data Engineer
+Years of experience: 0
+Skills: SQL, PostgreSQL, AWS, Airflow
+
+Summary
+Data Engineer who has shipped projects using SQL and PostgreSQL.
+
+Projects
+- Cut page or api response time using SQL and PostgreSQL, with no downtime.
+- Led a migration using AWS and Airflow, serving 10,000 monthly users.

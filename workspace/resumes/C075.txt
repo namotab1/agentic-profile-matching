@@ -1,0 +1,11 @@
+Name: Sara Khan
+Title: Frontend Developer
+Years of experience: 2
+Skills: HTML, JavaScript, CSS, React
+
+Summary
+Frontend Developer who has shipped projects using HTML and JavaScript.
+
+Projects
+- Built a customer dashboard using HTML and JavaScript, serving 10,000 monthly users.
+- Automated the release process using CSS and React, with no downtime.

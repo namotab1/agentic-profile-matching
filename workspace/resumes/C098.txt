@@ -1,0 +1,11 @@
+Name: Meera Das
+Title: Full Stack Developer
+Years of experience: 4
+Skills: Node.js, Python, AWS, React
+
+Summary
+Full Stack Developer who has shipped projects using Node.js and Python.
+
+Projects
+- Automated the release process using Node.js and Python, used by 40 support staff.
+- Built an internal admin tool using AWS and React, with tests added to CI.

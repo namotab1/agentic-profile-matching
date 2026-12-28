@@ -1,0 +1,12 @@
+Name: Meera Mehta
+Title: Frontend Developer
+Years of experience: 3
+Skills: CSS, React, Docker, Next.js, HTML, JavaScript
+
+Summary
+Frontend Developer who has shipped projects using CSS and React.
+
+Projects
+- Built an internal admin tool using CSS and React, with tests added to CI.
+- Cut page or api response time using Docker and Next.js, with no downtime.
+- Cut page or api response time using HTML and JavaScript, saving the team 5 hours a week.

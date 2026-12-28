@@ -1,0 +1,12 @@
+Name: Neha Patel
+Title: Full Stack Developer
+Years of experience: 2
+Skills: Node.js, TypeScript, AWS, Python, MongoDB
+
+Summary
+Full Stack Developer who has shipped projects using Node.js and TypeScript.
+
+Projects
+- Fixed recurring production bugs using Node.js and TypeScript, reducing load time by 35%.
+- Built a customer dashboard using AWS and Python, serving 10,000 monthly users.
+- Automated the release process using MongoDB, with tests added to CI.

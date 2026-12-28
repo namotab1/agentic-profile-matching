@@ -1,0 +1,11 @@
+Name: John Das
+Title: Backend Developer
+Years of experience: 10
+Skills: Django, PostgreSQL, Docker, FastAPI
+
+Summary
+Backend Developer who has shipped projects using Django and PostgreSQL.
+
+Projects
+- Fixed recurring production bugs using Django and PostgreSQL, saving the team 5 hours a week.
+- Cut page or api response time using Docker and FastAPI, with no downtime.

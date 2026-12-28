@@ -1,0 +1,12 @@
+Name: Rahul Iyer
+Title: Full Stack Developer
+Years of experience: 6
+Skills: Docker, TypeScript, Node.js, Python, MongoDB, JavaScript
+
+Summary
+Full Stack Developer who has shipped projects using Docker and TypeScript.
+
+Projects
+- Fixed recurring production bugs using Docker and TypeScript, with no downtime.
+- Cut page or api response time using Node.js and Python, saving the team 5 hours a week.
+- Built an internal admin tool using MongoDB and JavaScript, with tests added to CI.

@@ -1,0 +1,12 @@
+Name: Rahul Patel
+Title: Full Stack Developer
+Years of experience: 6
+Skills: Node.js, MongoDB, Docker, TypeScript, JavaScript, React
+
+Summary
+Full Stack Developer who has shipped projects using Node.js and MongoDB.
+
+Projects
+- Built a customer dashboard using Node.js and MongoDB, saving the team 5 hours a week.
+- Built an internal admin tool using Docker and TypeScript, with no downtime.
+- Fixed recurring production bugs using JavaScript and React, with no downtime.

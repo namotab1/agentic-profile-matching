@@ -1,0 +1,11 @@
+Name: Neha Khan
+Title: Data Engineer
+Years of experience: 6
+Skills: PostgreSQL, Airflow, SQL, Python
+
+Summary
+Data Engineer who has shipped projects using PostgreSQL and Airflow.
+
+Projects
+- Built an internal admin tool using PostgreSQL and Airflow, saving the team 5 hours a week.
+- Fixed recurring production bugs using SQL and Python, used by 40 support staff.

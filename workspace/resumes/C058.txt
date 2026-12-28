@@ -1,0 +1,11 @@
+Name: Neha Das
+Title: Frontend Developer
+Years of experience: 9
+Skills: HTML, JavaScript, React
+
+Summary
+Frontend Developer who has shipped projects using HTML and JavaScript.
+
+Projects
+- Cut page or api response time using HTML and JavaScript, reducing load time by 35%.
+- Cut page or api response time using React, serving 10,000 monthly users.

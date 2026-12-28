@@ -1,0 +1,11 @@
+Name: John Shah
+Title: Frontend Developer
+Years of experience: 2
+Skills: CSS, JavaScript, Next.js
+
+Summary
+Frontend Developer who has shipped projects using CSS and JavaScript.
+
+Projects
+- Fixed recurring production bugs using CSS and JavaScript, used by 40 support staff.
+- Fixed recurring production bugs using Next.js, with no downtime.

@@ -1,0 +1,12 @@
+Name: David Lee
+Title: Backend Developer
+Years of experience: 1
+Skills: Python, Django, Redis, FastAPI, REST APIs, Docker
+
+Summary
+Backend Developer who has shipped projects using Python and Django.
+
+Projects
+- Built an internal admin tool using Python and Django, serving 10,000 monthly users.
+- Built a customer dashboard using Redis and FastAPI, with no downtime.
+- Cut page or api response time using REST APIs and Docker, serving 10,000 monthly users.

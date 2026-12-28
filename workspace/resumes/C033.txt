@@ -1,0 +1,11 @@
+Name: Priya Smith
+Title: Full Stack Developer
+Years of experience: 1
+Skills: JavaScript, TypeScript, React
+
+Summary
+Full Stack Developer who has shipped projects using JavaScript and TypeScript.
+
+Projects
+- Fixed recurring production bugs using JavaScript and TypeScript, saving the team 5 hours a week.
+- Cut page or api response time using React, with tests added to CI.

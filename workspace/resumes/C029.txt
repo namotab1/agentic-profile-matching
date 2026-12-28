@@ -1,0 +1,11 @@
+Name: Aarav Lee
+Title: Frontend Developer
+Years of experience: 9
+Skills: Next.js, Redux, CSS
+
+Summary
+Frontend Developer who has shipped projects using Next.js and Redux.
+
+Projects
+- Built an internal admin tool using Next.js and Redux, with tests added to CI.
+- Led a migration using CSS, reducing load time by 35%.

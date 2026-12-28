@@ -1,0 +1,12 @@
+Name: Vikram Mehta
+Title: Backend Developer
+Years of experience: 4
+Skills: Docker, REST APIs, PostgreSQL, Redis, Python, FastAPI
+
+Summary
+Backend Developer who has shipped projects using Docker and REST APIs.
+
+Projects
+- Cut page or api response time using Docker and REST APIs, serving 10,000 monthly users.
+- Fixed recurring production bugs using PostgreSQL and Redis, reducing load time by 35%.
+- Led a migration using Python and FastAPI, with no downtime.

@@ -1,0 +1,12 @@
+Name: Vikram Brown
+Title: Full Stack Developer
+Years of experience: 8
+Skills: Python, JavaScript, Docker, AWS, React
+
+Summary
+Full Stack Developer who has shipped projects using Python and JavaScript.
+
+Projects
+- Cut page or api response time using Python and JavaScript, used by 40 support staff.
+- Cut page or api response time using Docker and AWS, with no downtime.
+- Automated the release process using React, serving 10,000 monthly users.

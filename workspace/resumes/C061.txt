@@ -1,0 +1,11 @@
+Name: Vikram Shah
+Title: Backend Developer
+Years of experience: 1
+Skills: Redis, Docker, Django
+
+Summary
+Backend Developer who has shipped projects using Redis and Docker.
+
+Projects
+- Fixed recurring production bugs using Redis and Docker, with tests added to CI.
+- Fixed recurring production bugs using Django, saving the team 5 hours a week.

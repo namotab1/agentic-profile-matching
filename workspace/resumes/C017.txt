@@ -1,0 +1,11 @@
+Name: Jane Mehta
+Title: Data Engineer
+Years of experience: 3
+Skills: Spark, Kafka, AWS, Airflow
+
+Summary
+Data Engineer who has shipped projects using Spark and Kafka.
+
+Projects
+- Built an internal admin tool using Spark and Kafka, with no downtime.
+- Fixed recurring production bugs using AWS and Airflow, reducing load time by 35%.

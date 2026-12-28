@@ -1,0 +1,11 @@
+Name: Priya Brown
+Title: Frontend Developer
+Years of experience: 8
+Skills: JavaScript, Redux, Docker
+
+Summary
+Frontend Developer who has shipped projects using JavaScript and Redux.
+
+Projects
+- Built a customer dashboard using JavaScript and Redux, with tests added to CI.
+- Built an internal admin tool using Docker, saving the team 5 hours a week.

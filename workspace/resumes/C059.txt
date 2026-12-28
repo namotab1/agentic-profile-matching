@@ -1,0 +1,11 @@
+Name: Neha Lee
+Title: Frontend Developer
+Years of experience: 2
+Skills: Docker, Redux, TypeScript, Next.js
+
+Summary
+Frontend Developer who has shipped projects using Docker and Redux.
+
+Projects
+- Built an internal admin tool using Docker and Redux, saving the team 5 hours a week.
+- Fixed recurring production bugs using TypeScript and Next.js, with no downtime.

@@ -1,0 +1,11 @@
+Name: Jane Lee
+Title: Backend Developer
+Years of experience: 3
+Skills: Python, Docker, REST APIs
+
+Summary
+Backend Developer who has shipped projects using Python and Docker.
+
+Projects
+- Built a customer dashboard using Python and Docker, used by 40 support staff.
+- Led a migration using REST APIs, used by 40 support staff.

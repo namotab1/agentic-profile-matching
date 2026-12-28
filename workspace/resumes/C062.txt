@@ -1,0 +1,11 @@
+Name: Vikram Patel
+Title: Frontend Developer
+Years of experience: 10
+Skills: Redux, CSS, HTML
+
+Summary
+Frontend Developer who has shipped projects using Redux and CSS.
+
+Projects
+- Led a migration using Redux and CSS, used by 40 support staff.
+- Built an internal admin tool using HTML, with no downtime.

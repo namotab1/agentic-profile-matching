@@ -1,0 +1,12 @@
+Name: Meera Smith
+Title: Full Stack Developer
+Years of experience: 2
+Skills: JavaScript, Node.js, Docker, MongoDB, AWS, React
+
+Summary
+Full Stack Developer who has shipped projects using JavaScript and Node.js.
+
+Projects
+- Built a customer dashboard using JavaScript and Node.js, saving the team 5 hours a week.
+- Automated the release process using Docker and MongoDB, saving the team 5 hours a week.
+- Fixed recurring production bugs using AWS and React, reducing load time by 35%.

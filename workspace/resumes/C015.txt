@@ -1,0 +1,11 @@
+Name: Jane Khan
+Title: Full Stack Developer
+Years of experience: 0
+Skills: React, Docker, JavaScript, MongoDB
+
+Summary
+Full Stack Developer who has shipped projects using React and Docker.
+
+Projects
+- Built a customer dashboard using React and Docker, with tests added to CI.
+- Led a migration using JavaScript and MongoDB, reducing load time by 35%.

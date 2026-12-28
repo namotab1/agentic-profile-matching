@@ -1,0 +1,12 @@
+Name: David Smith
+Title: Frontend Developer
+Years of experience: 7
+Skills: Next.js, React, JavaScript, CSS, TypeScript, HTML
+
+Summary
+Frontend Developer who has shipped projects using Next.js and React.
+
+Projects
+- Fixed recurring production bugs using Next.js and React, serving 10,000 monthly users.
+- Built a customer dashboard using JavaScript and CSS, reducing load time by 35%.
+- Led a migration using TypeScript and HTML, saving the team 5 hours a week.

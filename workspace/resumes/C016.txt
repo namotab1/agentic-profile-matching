@@ -1,0 +1,11 @@
+Name: Jane Brown
+Title: Frontend Developer
+Years of experience: 1
+Skills: JavaScript, React, Redux, HTML
+
+Summary
+Frontend Developer who has shipped projects using JavaScript and React.
+
+Projects
+- Built an internal admin tool using JavaScript and React, reducing load time by 35%.
+- Cut page or api response time using Redux and HTML, with no downtime.

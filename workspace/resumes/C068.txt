@@ -1,0 +1,12 @@
+Name: Vikram Das
+Title: Full Stack Developer
+Years of experience: 7
+Skills: Python, MongoDB, TypeScript, Docker, JavaScript, Node.js
+
+Summary
+Full Stack Developer who has shipped projects using Python and MongoDB.
+
+Projects
+- Led a migration using Python and MongoDB, with tests added to CI.
+- Led a migration using TypeScript and Docker, reducing load time by 35%.
+- Built a customer dashboard using JavaScript and Node.js, with no downtime.

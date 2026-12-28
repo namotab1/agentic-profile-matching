@@ -1,0 +1,11 @@
+Name: Vikram Smith
+Title: Full Stack Developer
+Years of experience: 1
+Skills: AWS, TypeScript, MongoDB
+
+Summary
+Full Stack Developer who has shipped projects using AWS and TypeScript.
+
+Projects
+- Automated the release process using AWS and TypeScript, with tests added to CI.
+- Fixed recurring production bugs using MongoDB, serving 10,000 monthly users.

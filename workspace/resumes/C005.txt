@@ -1,0 +1,11 @@
+Name: John Khan
+Title: Full Stack Developer
+Years of experience: 6
+Skills: TypeScript, Docker, React
+
+Summary
+Full Stack Developer who has shipped projects using TypeScript and Docker.
+
+Projects
+- Built a customer dashboard using TypeScript and Docker, saving the team 5 hours a week.
+- Led a migration using React, with no downtime.

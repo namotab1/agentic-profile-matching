@@ -1,0 +1,12 @@
+Name: Rahul Smith
+Title: Backend Developer
+Years of experience: 1
+Skills: PostgreSQL, Python, FastAPI, Redis, REST APIs
+
+Summary
+Backend Developer who has shipped projects using PostgreSQL and Python.
+
+Projects
+- Fixed recurring production bugs using PostgreSQL and Python, with tests added to CI.
+- Built an internal admin tool using FastAPI and Redis, with tests added to CI.
+- Fixed recurring production bugs using REST APIs, serving 10,000 monthly users.

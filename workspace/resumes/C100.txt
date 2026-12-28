@@ -1,0 +1,11 @@
+Name: Meera Rao
+Title: Full Stack Developer
+Years of experience: 5
+Skills: Docker, AWS, MongoDB, JavaScript
+
+Summary
+Full Stack Developer who has shipped projects using Docker and AWS.
+
+Projects
+- Built a customer dashboard using Docker and AWS, serving 10,000 monthly users.
+- Built a customer dashboard using MongoDB and JavaScript, reducing load time by 35%.

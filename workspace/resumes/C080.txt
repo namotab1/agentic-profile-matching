@@ -1,0 +1,11 @@
+Name: Sara Rao
+Title: Frontend Developer
+Years of experience: 4
+Skills: Docker, CSS, Redux, HTML
+
+Summary
+Frontend Developer who has shipped projects using Docker and CSS.
+
+Projects
+- Cut page or api response time using Docker and CSS, saving the team 5 hours a week.
+- Automated the release process using Redux and HTML, with no downtime.

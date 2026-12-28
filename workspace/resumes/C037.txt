@@ -1,0 +1,12 @@
+Name: Priya Mehta
+Title: Backend Developer
+Years of experience: 3
+Skills: Django, Python, FastAPI, Redis, Docker, REST APIs
+
+Summary
+Backend Developer who has shipped projects using Django and Python.
+
+Projects
+- Fixed recurring production bugs using Django and Python, reducing load time by 35%.
+- Fixed recurring production bugs using FastAPI and Redis, used by 40 support staff.
+- Led a migration using Docker and REST APIs, saving the team 5 hours a week.

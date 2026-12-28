@@ -1,0 +1,12 @@
+Name: David Brown
+Title: Data Engineer
+Years of experience: 9
+Skills: Airflow, SQL, PostgreSQL, AWS, Kafka, Python
+
+Summary
+Data Engineer who has shipped projects using Airflow and SQL.
+
+Projects
+- Built an internal admin tool using Airflow and SQL, with no downtime.
+- Cut page or api response time using PostgreSQL and AWS, used by 40 support staff.
+- Led a migration using Kafka and Python, serving 10,000 monthly users.

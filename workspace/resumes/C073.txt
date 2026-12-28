@@ -1,0 +1,11 @@
+Name: Sara Smith
+Title: Frontend Developer
+Years of experience: 1
+Skills: TypeScript, Next.js, CSS, Docker
+
+Summary
+Frontend Developer who has shipped projects using TypeScript and Next.js.
+
+Projects
+- Cut page or api response time using TypeScript and Next.js, used by 40 support staff.
+- Built an internal admin tool using CSS and Docker, serving 10,000 monthly users.

@@ -1,0 +1,12 @@
+Name: Sara Mehta
+Title: Backend Developer
+Years of experience: 1
+Skills: Python, Redis, Django, Docker, PostgreSQL, REST APIs
+
+Summary
+Backend Developer who has shipped projects using Python and Redis.
+
+Projects
+- Built a customer dashboard using Python and Redis, reducing load time by 35%.
+- Led a migration using Django and Docker, saving the team 5 hours a week.
+- Fixed recurring production bugs using PostgreSQL and REST APIs, saving the team 5 hours a week.

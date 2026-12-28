@@ -1,0 +1,12 @@
+Name: John Mehta
+Title: Full Stack Developer
+Years of experience: 4
+Skills: Python, Node.js, JavaScript, TypeScript, AWS, Docker
+
+Summary
+Full Stack Developer who has shipped projects using Python and Node.js.
+
+Projects
+- Fixed recurring production bugs using Python and Node.js, with no downtime.
+- Fixed recurring production bugs using JavaScript and TypeScript, used by 40 support staff.
+- Built an internal admin tool using AWS and Docker, with no downtime.

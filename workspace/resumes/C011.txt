@@ -1,0 +1,12 @@
+Name: Jane Shah
+Title: Full Stack Developer
+Years of experience: 0
+Skills: AWS, JavaScript, Node.js, Python, MongoDB, React
+
+Summary
+Full Stack Developer who has shipped projects using AWS and JavaScript.
+
+Projects
+- Built a customer dashboard using AWS and JavaScript, reducing load time by 35%.
+- Fixed recurring production bugs using Node.js and Python, reducing load time by 35%.
+- Fixed recurring production bugs using MongoDB and React, serving 10,000 monthly users.

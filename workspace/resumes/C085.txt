@@ -1,0 +1,12 @@
+Name: David Khan
+Title: Frontend Developer
+Years of experience: 2
+Skills: JavaScript, Docker, React, HTML, Redux, TypeScript
+
+Summary
+Frontend Developer who has shipped projects using JavaScript and Docker.
+
+Projects
+- Automated the release process using JavaScript and Docker, with no downtime.
+- Led a migration using React and HTML, saving the team 5 hours a week.
+- Fixed recurring production bugs using Redux and TypeScript, with tests added to CI.

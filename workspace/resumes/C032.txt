@@ -1,0 +1,11 @@
+Name: Priya Patel
+Title: Full Stack Developer
+Years of experience: 9
+Skills: TypeScript, AWS, Docker, JavaScript
+
+Summary
+Full Stack Developer who has shipped projects using TypeScript and AWS.
+
+Projects
+- Fixed recurring production bugs using TypeScript and AWS, saving the team 5 hours a week.
+- Built a customer dashboard using Docker and JavaScript, with no downtime.

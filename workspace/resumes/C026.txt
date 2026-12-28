@@ -1,0 +1,11 @@
+Name: Aarav Brown
+Title: Data Engineer
+Years of experience: 9
+Skills: SQL, Spark, PostgreSQL, Python
+
+Summary
+Data Engineer who has shipped projects using SQL and Spark.
+
+Projects
+- Fixed recurring production bugs using SQL and Spark, saving the team 5 hours a week.
+- Built a customer dashboard using PostgreSQL and Python, with no downtime.

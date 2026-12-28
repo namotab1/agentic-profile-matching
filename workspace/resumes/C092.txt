@@ -1,0 +1,12 @@
+Name: Meera Patel
+Title: Frontend Developer
+Years of experience: 4
+Skills: JavaScript, Next.js, Redux, React, HTML, CSS
+
+Summary
+Frontend Developer who has shipped projects using JavaScript and Next.js.
+
+Projects
+- Built a customer dashboard using JavaScript and Next.js, used by 40 support staff.
+- Led a migration using Redux and React, used by 40 support staff.
+- Led a migration using HTML and CSS, with tests added to CI.

@@ -1,0 +1,12 @@
+Name: Jane Rao
+Title: Backend Developer
+Years of experience: 9
+Skills: Docker, PostgreSQL, Django, Redis, FastAPI
+
+Summary
+Backend Developer who has shipped projects using Docker and PostgreSQL.
+
+Projects
+- Built an internal admin tool using Docker and PostgreSQL, serving 10,000 monthly users.
+- Cut page or api response time using Django and Redis, serving 10,000 monthly users.
+- Automated the release process using FastAPI, reducing load time by 35%.

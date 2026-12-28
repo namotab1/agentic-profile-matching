@@ -1,0 +1,11 @@
+Name: Jane Smith
+Title: Full Stack Developer
+Years of experience: 7
+Skills: Docker, MongoDB, Node.js
+
+Summary
+Full Stack Developer who has shipped projects using Docker and MongoDB.
+
+Projects
+- Built a customer dashboard using Docker and MongoDB, with no downtime.
+- Fixed recurring production bugs using Node.js, with tests added to CI.

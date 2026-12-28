@@ -1,0 +1,12 @@
+Name: Neha Brown
+Title: Frontend Developer
+Years of experience: 6
+Skills: TypeScript, Next.js, HTML, JavaScript, React, CSS
+
+Summary
+Frontend Developer who has shipped projects using TypeScript and Next.js.
+
+Projects
+- Led a migration using TypeScript and Next.js, reducing load time by 35%.
+- Automated the release process using HTML and JavaScript, with tests added to CI.
+- Led a migration using React and CSS, serving 10,000 monthly users.

@@ -1,0 +1,12 @@
+Name: Sara Lee
+Title: Data Engineer
+Years of experience: 10
+Skills: Kafka, Spark, Python, PostgreSQL, Airflow
+
+Summary
+Data Engineer who has shipped projects using Kafka and Spark.
+
+Projects
+- Built an internal admin tool using Kafka and Spark, saving the team 5 hours a week.
+- Built a customer dashboard using Python and PostgreSQL, with no downtime.
+- Led a migration using Airflow, saving the team 5 hours a week.

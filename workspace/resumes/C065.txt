@@ -1,0 +1,12 @@
+Name: Vikram Khan
+Title: Frontend Developer
+Years of experience: 5
+Skills: Docker, JavaScript, HTML, CSS, Redux
+
+Summary
+Frontend Developer who has shipped projects using Docker and JavaScript.
+
+Projects
+- Built a customer dashboard using Docker and JavaScript, serving 10,000 monthly users.
+- Led a migration using HTML and CSS, reducing load time by 35%.
+- Automated the release process using Redux, reducing load time by 35%.

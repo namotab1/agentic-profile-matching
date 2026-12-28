@@ -1,0 +1,11 @@
+Name: Aarav Patel
+Title: Frontend Developer
+Years of experience: 1
+Skills: Next.js, Redux, TypeScript
+
+Summary
+Frontend Developer who has shipped projects using Next.js and Redux.
+
+Projects
+- Cut page or api response time using Next.js and Redux, reducing load time by 35%.
+- Cut page or api response time using TypeScript, saving the team 5 hours a week.

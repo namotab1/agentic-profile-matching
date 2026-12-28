@@ -1,0 +1,12 @@
+Name: Meera Brown
+Title: Data Engineer
+Years of experience: 6
+Skills: SQL, Airflow, AWS, Python, Kafka
+
+Summary
+Data Engineer who has shipped projects using SQL and Airflow.
+
+Projects
+- Built an internal admin tool using SQL and Airflow, with tests added to CI.
+- Built an internal admin tool using AWS and Python, with tests added to CI.
+- Fixed recurring production bugs using Kafka, with tests added to CI.

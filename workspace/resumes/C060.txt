@@ -1,0 +1,11 @@
+Name: Neha Rao
+Title: Frontend Developer
+Years of experience: 4
+Skills: CSS, React, Docker, Next.js
+
+Summary
+Frontend Developer who has shipped projects using CSS and React.
+
+Projects
+- Built an internal admin tool using CSS and React, with no downtime.
+- Automated the release process using Docker and Next.js, serving 10,000 monthly users.

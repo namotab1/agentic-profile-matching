@@ -1,0 +1,12 @@
+Name: David Iyer
+Title: Backend Developer
+Years of experience: 10
+Skills: PostgreSQL, Docker, REST APIs, Python, Redis
+
+Summary
+Backend Developer who has shipped projects using PostgreSQL and Docker.
+
+Projects
+- Built an internal admin tool using PostgreSQL and Docker, reducing load time by 35%.
+- Fixed recurring production bugs using REST APIs and Python, reducing load time by 35%.
+- Led a migration using Redis, saving the team 5 hours a week.

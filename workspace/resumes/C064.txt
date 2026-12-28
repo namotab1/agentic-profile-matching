@@ -1,0 +1,12 @@
+Name: Vikram Iyer
+Title: Backend Developer
+Years of experience: 7
+Skills: Django, Docker, Redis, FastAPI, PostgreSQL, REST APIs
+
+Summary
+Backend Developer who has shipped projects using Django and Docker.
+
+Projects
+- Automated the release process using Django and Docker, with no downtime.
+- Built an internal admin tool using Redis and FastAPI, with tests added to CI.
+- Led a migration using PostgreSQL and REST APIs, reducing load time by 35%.

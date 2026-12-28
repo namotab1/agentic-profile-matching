@@ -1,0 +1,11 @@
+Name: Vikram Rao
+Title: Full Stack Developer
+Years of experience: 5
+Skills: MongoDB, JavaScript, Node.js
+
+Summary
+Full Stack Developer who has shipped projects using MongoDB and JavaScript.
+
+Projects
+- Cut page or api response time using MongoDB and JavaScript, with tests added to CI.
+- Built a customer dashboard using Node.js, with no downtime.

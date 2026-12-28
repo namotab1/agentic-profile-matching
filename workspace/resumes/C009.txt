@@ -1,0 +1,11 @@
+Name: John Lee
+Title: Full Stack Developer
+Years of experience: 5
+Skills: MongoDB, AWS, React
+
+Summary
+Full Stack Developer who has shipped projects using MongoDB and AWS.
+
+Projects
+- Automated the release process using MongoDB and AWS, with tests added to CI.
+- Built a customer dashboard using React, reducing load time by 35%.

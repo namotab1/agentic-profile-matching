@@ -1,0 +1,12 @@
+Name: Rahul Rao
+Title: Frontend Developer
+Years of experience: 9
+Skills: TypeScript, Next.js, HTML, CSS, Docker, JavaScript
+
+Summary
+Frontend Developer who has shipped projects using TypeScript and Next.js.
+
+Projects
+- Fixed recurring production bugs using TypeScript and Next.js, saving the team 5 hours a week.
+- Automated the release process using HTML and CSS, saving the team 5 hours a week.
+- Automated the release process using Docker and JavaScript, reducing load time by 35%.

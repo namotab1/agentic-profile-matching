@@ -1,0 +1,11 @@
+Name: Aarav Shah
+Title: Frontend Developer
+Years of experience: 6
+Skills: Next.js, TypeScript, HTML
+
+Summary
+Frontend Developer who has shipped projects using Next.js and TypeScript.
+
+Projects
+- Automated the release process using Next.js and TypeScript, with no downtime.
+- Built a customer dashboard using HTML, with no downtime.

@@ -1,0 +1,12 @@
+Name: Vikram Lee
+Title: Backend Developer
+Years of experience: 3
+Skills: Python, Docker, Redis, Django, REST APIs
+
+Summary
+Backend Developer who has shipped projects using Python and Docker.
+
+Projects
+- Fixed recurring production bugs using Python and Docker, serving 10,000 monthly users.
+- Led a migration using Redis and Django, with no downtime.
+- Built an internal admin tool using REST APIs, saving the team 5 hours a week.

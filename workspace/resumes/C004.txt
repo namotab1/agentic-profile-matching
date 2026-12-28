@@ -1,0 +1,11 @@
+Name: John Iyer
+Title: Backend Developer
+Years of experience: 6
+Skills: REST APIs, FastAPI, Python, Redis
+
+Summary
+Backend Developer who has shipped projects using REST APIs and FastAPI.
+
+Projects
+- Built a customer dashboard using REST APIs and FastAPI, with tests added to CI.
+- Led a migration using Python and Redis, saving the team 5 hours a week.

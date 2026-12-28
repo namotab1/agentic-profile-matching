@@ -1,0 +1,11 @@
+Name: Aarav Mehta
+Title: Full Stack Developer
+Years of experience: 8
+Skills: React, Docker, MongoDB
+
+Summary
+Full Stack Developer who has shipped projects using React and Docker.
+
+Projects
+- Built an internal admin tool using React and Docker, reducing load time by 35%.
+- Built a customer dashboard using MongoDB, saving the team 5 hours a week.

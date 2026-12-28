@@ -1,0 +1,12 @@
+Name: Rahul Das
+Title: Backend Developer
+Years of experience: 6
+Skills: Redis, Python, PostgreSQL, REST APIs, FastAPI, Docker
+
+Summary
+Backend Developer who has shipped projects using Redis and Python.
+
+Projects
+- Automated the release process using Redis and Python, serving 10,000 monthly users.
+- Cut page or api response time using PostgreSQL and REST APIs, reducing load time by 35%.
+- Fixed recurring production bugs using FastAPI and Docker, with no downtime.

@@ -1,0 +1,12 @@
+Name: Jane Patel
+Title: Frontend Developer
+Years of experience: 0
+Skills: Next.js, CSS, HTML, Docker, TypeScript, Redux
+
+Summary
+Frontend Developer who has shipped projects using Next.js and CSS.
+
+Projects
+- Fixed recurring production bugs using Next.js and CSS, with no downtime.
+- Built a customer dashboard using HTML and Docker, with no downtime.
+- Built an internal admin tool using TypeScript and Redux, with tests added to CI.

@@ -1,0 +1,11 @@
+Name: Priya Shah
+Title: Frontend Developer
+Years of experience: 2
+Skills: HTML, CSS, TypeScript
+
+Summary
+Frontend Developer who has shipped projects using HTML and CSS.
+
+Projects
+- Led a migration using HTML and CSS, used by 40 support staff.
+- Cut page or api response time using TypeScript, with tests added to CI.

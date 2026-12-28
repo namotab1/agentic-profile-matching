@@ -1,0 +1,12 @@
+Name: John Patel
+Title: Frontend Developer
+Years of experience: 9
+Skills: React, Docker, Next.js, JavaScript, CSS, TypeScript
+
+Summary
+Frontend Developer who has shipped projects using React and Docker.
+
+Projects
+- Built a customer dashboard using React and Docker, saving the team 5 hours a week.
+- Cut page or api response time using Next.js and JavaScript, with no downtime.
+- Fixed recurring production bugs using CSS and TypeScript, with no downtime.

@@ -1,0 +1,12 @@
+Name: Priya Lee
+Title: Backend Developer
+Years of experience: 7
+Skills: Django, Docker, Python, PostgreSQL, Redis
+
+Summary
+Backend Developer who has shipped projects using Django and Docker.
+
+Projects
+- Cut page or api response time using Django and Docker, reducing load time by 35%.
+- Automated the release process using Python and PostgreSQL, with tests added to CI.
+- Led a migration using Redis, reducing load time by 35%.

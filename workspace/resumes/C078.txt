@@ -1,0 +1,12 @@
+Name: Sara Das
+Title: Full Stack Developer
+Years of experience: 8
+Skills: Node.js, MongoDB, Python, JavaScript, AWS, TypeScript
+
+Summary
+Full Stack Developer who has shipped projects using Node.js and MongoDB.
+
+Projects
+- Built an internal admin tool using Node.js and MongoDB, serving 10,000 monthly users.
+- Automated the release process using Python and JavaScript, used by 40 support staff.
+- Built an internal admin tool using AWS and TypeScript, used by 40 support staff.

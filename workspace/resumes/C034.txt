@@ -1,0 +1,11 @@
+Name: Priya Iyer
+Title: Full Stack Developer
+Years of experience: 8
+Skills: Python, Node.js, TypeScript, JavaScript
+
+Summary
+Full Stack Developer who has shipped projects using Python and Node.js.
+
+Projects
+- Automated the release process using Python and Node.js, with tests added to CI.
+- Built a customer dashboard using TypeScript and JavaScript, used by 40 support staff.

@@ -1,0 +1,12 @@
+Name: Sara Shah
+Title: Backend Developer
+Years of experience: 2
+Skills: Python, REST APIs, Redis, FastAPI, PostgreSQL
+
+Summary
+Backend Developer who has shipped projects using Python and REST APIs.
+
+Projects
+- Fixed recurring production bugs using Python and REST APIs, serving 10,000 monthly users.
+- Built a customer dashboard using Redis and FastAPI, used by 40 support staff.
+- Built an internal admin tool using PostgreSQL, with tests added to CI.

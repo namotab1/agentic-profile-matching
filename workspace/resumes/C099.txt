@@ -1,0 +1,11 @@
+Name: Meera Lee
+Title: Backend Developer
+Years of experience: 2
+Skills: FastAPI, REST APIs, PostgreSQL
+
+Summary
+Backend Developer who has shipped projects using FastAPI and REST APIs.
+
+Projects
+- Cut page or api response time using FastAPI and REST APIs, reducing load time by 35%.
+- Built an internal admin tool using PostgreSQL, with tests added to CI.

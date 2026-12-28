@@ -1,0 +1,12 @@
+Name: Neha Smith
+Title: Data Engineer
+Years of experience: 9
+Skills: Python, SQL, Airflow, Kafka, Spark, PostgreSQL
+
+Summary
+Data Engineer who has shipped projects using Python and SQL.
+
+Projects
+- Automated the release process using Python and SQL, serving 10,000 monthly users.
+- Built a customer dashboard using Airflow and Kafka, with tests added to CI.
+- Led a migration using Spark and PostgreSQL, serving 10,000 monthly users.

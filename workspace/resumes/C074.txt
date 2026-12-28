@@ -1,0 +1,12 @@
+Name: Sara Iyer
+Title: Backend Developer
+Years of experience: 9
+Skills: PostgreSQL, REST APIs, FastAPI, Docker, Django, Python
+
+Summary
+Backend Developer who has shipped projects using PostgreSQL and REST APIs.
+
+Projects
+- Fixed recurring production bugs using PostgreSQL and REST APIs, used by 40 support staff.
+- Cut page or api response time using FastAPI and Docker, with no downtime.
+- Cut page or api response time using Django and Python, with tests added to CI.

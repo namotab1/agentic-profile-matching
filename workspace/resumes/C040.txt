@@ -1,0 +1,11 @@
+Name: Priya Rao
+Title: Backend Developer
+Years of experience: 5
+Skills: Docker, Django, PostgreSQL
+
+Summary
+Backend Developer who has shipped projects using Docker and Django.
+
+Projects
+- Led a migration using Docker and Django, used by 40 support staff.
+- Led a migration using PostgreSQL, with tests added to CI.

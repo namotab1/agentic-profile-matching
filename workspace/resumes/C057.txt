@@ -1,0 +1,12 @@
+Name: Neha Mehta
+Title: Full Stack Developer
+Years of experience: 8
+Skills: Docker, AWS, React, MongoDB, Python, JavaScript
+
+Summary
+Full Stack Developer who has shipped projects using Docker and AWS.
+
+Projects
+- Built a customer dashboard using Docker and AWS, with tests added to CI.
+- Cut page or api response time using React and MongoDB, with no downtime.
+- Built a customer dashboard using Python and JavaScript, with no downtime.

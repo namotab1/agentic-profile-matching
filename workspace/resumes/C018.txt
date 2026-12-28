@@ -1,0 +1,12 @@
+Name: Jane Das
+Title: Full Stack Developer
+Years of experience: 3
+Skills: Python, MongoDB, Docker, AWS, React, TypeScript
+
+Summary
+Full Stack Developer who has shipped projects using Python and MongoDB.
+
+Projects
+- Built a customer dashboard using Python and MongoDB, with tests added to CI.
+- Built a customer dashboard using Docker and AWS, saving the team 5 hours a week.
+- Built an internal admin tool using React and TypeScript, reducing load time by 35%.

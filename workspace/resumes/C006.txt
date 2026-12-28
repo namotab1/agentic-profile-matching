@@ -1,0 +1,11 @@
+Name: John Brown
+Title: Full Stack Developer
+Years of experience: 4
+Skills: Node.js, React, Python, TypeScript
+
+Summary
+Full Stack Developer who has shipped projects using Node.js and React.
+
+Projects
+- Built a customer dashboard using Node.js and React, reducing load time by 35%.
+- Built a customer dashboard using Python and TypeScript, serving 10,000 monthly users.

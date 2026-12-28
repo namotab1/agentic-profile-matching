@@ -1,0 +1,12 @@
+Name: Rahul Brown
+Title: Data Engineer
+Years of experience: 10
+Skills: Airflow, AWS, SQL, PostgreSQL, Spark, Python
+
+Summary
+Data Engineer who has shipped projects using Airflow and AWS.
+
+Projects
+- Built a customer dashboard using Airflow and AWS, with tests added to CI.
+- Built an internal admin tool using SQL and PostgreSQL, with no downtime.
+- Fixed recurring production bugs using Spark and Python, saving the team 5 hours a week.

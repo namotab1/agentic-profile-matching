@@ -1,0 +1,11 @@
+Name: Rahul Khan
+Title: Data Engineer
+Years of experience: 6
+Skills: Spark, PostgreSQL, SQL
+
+Summary
+Data Engineer who has shipped projects using Spark and PostgreSQL.
+
+Projects
+- Built an internal admin tool using Spark and PostgreSQL, saving the team 5 hours a week.
+- Fixed recurring production bugs using SQL, with tests added to CI.

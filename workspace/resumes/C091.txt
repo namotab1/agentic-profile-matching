@@ -1,0 +1,12 @@
+Name: Meera Shah
+Title: Full Stack Developer
+Years of experience: 1
+Skills: Python, TypeScript, AWS, MongoDB, React, JavaScript
+
+Summary
+Full Stack Developer who has shipped projects using Python and TypeScript.
+
+Projects
+- Cut page or api response time using Python and TypeScript, with no downtime.
+- Fixed recurring production bugs using AWS and MongoDB, with tests added to CI.
+- Cut page or api response time using React and JavaScript, with no downtime.

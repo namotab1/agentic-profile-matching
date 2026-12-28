@@ -1,0 +1,12 @@
+Name: David Patel
+Title: Full Stack Developer
+Years of experience: 1
+Skills: TypeScript, JavaScript, Python, MongoDB, React, Node.js
+
+Summary
+Full Stack Developer who has shipped projects using TypeScript and JavaScript.
+
+Projects
+- Led a migration using TypeScript and JavaScript, with tests added to CI.
+- Led a migration using Python and MongoDB, used by 40 support staff.
+- Automated the release process using React and Node.js, saving the team 5 hours a week.
